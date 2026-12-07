@@ -239,21 +239,8 @@ One HTML file, Mapbox GL JS 3.18, Mapbox Standard style (night preset), mercator
 
 ## 9. Known gaps
 
-- Area restrictions (`hvn_feature_polygons`) not shown.
+- **Area access not shown.** The NHVR National Network Map has an "Area access" layer (off by default in "Layers and controls") that draws filled areas such as council areas and operational areas. These most likely come from `hvn_feature_polygons` (450 features across 17 networks, about 60 MB of geometry), which the scripts do not read. The demo therefore shows roads, structures and point restrictions but not area-wide rules.
 - Only B-double general access (49 vehicles); other categories (road trains, PBS, B-triples) not covered.
 - Conditions are free text, not parsed.
 - The vehicle lookup comes from the public API; the pilot should use an NHVR-supplied file instead.
 - The demo is a single file built inside a Mapbox demo project; the pilot version is standalone with NHVR's own tokens (see the pilot guide).
-
-## 10. Suggested workshop flow (60 min)
-
-| Time | Segment |
-|------|---------|
-| 5 | Demo, what the user sees |
-| 10 | Data: NHVR sources, GeoPackage structure, vehicle -> network link |
-| 10 | Conversion and duplicate merge (look at one `networks` value) |
-| 15 | Tilesets: recipe, zoom layers, W201 story |
-| 10 | The web page: filter expression, layers, popups |
-| 10 | Pilot proposal, questions |
-
-Exercises to try after the session, easy to hard: change legend colours; add a road-name popup on line click; filter by `access_code`; show only roads for two vehicles at once; export `hvn_feature_polygons` as a new source.
