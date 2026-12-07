@@ -1,0 +1,8 @@
+# NHVR data and generated files: do not commit
+nhvr_networks/*.gpkg
+tileset/out/
+__pycache__/
+*.log
+.DS_Store
+# secrets
+.env

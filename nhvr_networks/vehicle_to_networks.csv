@@ -1,0 +1,96 @@
+exemption_set_id,vehicle_name,length_m,width_m,height_m,network_id,network_name_on_vehicle,network_display_name,network_wkid,gpkg_file,network_status,network_updated
+4,"B-double, up to 19m in length, over 50.5t",19,2.5,4.3,330,Australian Capital Territory B-double Network,ACT - B-Double Network,18000000,nhvr_hvn_18000000.gpkg,Published,2025-09-29
+4,"B-double, up to 19m in length, over 50.5t",19,2.5,4.3,5126,GML 19m B-double Routes (over 50 tonnes),NSW- 19m B-Double Over 50t,11240521,nhvr_hvn_11240521.gpkg,Published,2026-11-25
+4,"B-double, up to 19m in length, over 50.5t",19,2.5,4.3,565,23m B Double (GML),SA - 23m B Double (GML),14230700,nhvr_hvn_14230700.gpkg,Published,2026-10-22
+4,"B-double, up to 19m in length, over 50.5t",19,2.5,4.3,261,Victoria's Gazetted B-Double Network,Victoria's gazetted B-Double Network.,12230600,nhvr_hvn_12230600.gpkg,Published,2026-11-26
+5,"B-double, up to 23m in length",23,2.5,4.3,330,Australian Capital Territory B-double Network,ACT - B-Double Network,18000000,nhvr_hvn_18000000.gpkg,Published,2025-09-29
+5,"B-double, up to 23m in length",23,2.5,4.3,5127,GML 23m B-double Routes,NSW- 23m B-Double GML/CML,11240522,nhvr_hvn_11240522.gpkg,Published,2026-11-25
+5,"B-double, up to 23m in length",23,2.5,4.3,565,23m B Double (GML),SA - 23m B Double (GML),14230700,nhvr_hvn_14230700.gpkg,Published,2026-10-22
+5,"B-double, up to 23m in length",23,2.5,4.3,261,Victoria's Gazetted B-Double Network,Victoria's gazetted B-Double Network.,12230600,nhvr_hvn_12230600.gpkg,Published,2026-11-26
+6,"B-double, up to 23m in length (no quad axle group)",23,2.5,4.3,330,Australian Capital Territory B-double Network,ACT - B-Double Network,18000000,nhvr_hvn_18000000.gpkg,Published,2025-09-29
+6,"B-double, up to 23m in length (no quad axle group)",23,2.5,4.3,5127,GML 23m B-double Routes,NSW- 23m B-Double GML/CML,11240522,nhvr_hvn_11240522.gpkg,Published,2026-11-25
+6,"B-double, up to 23m in length (no quad axle group)",23,2.5,4.3,4018,B23 route (B-Double 23m network),QLD- B-Double (23m),13240102,nhvr_hvn_13240102.gpkg,Published,2026-09-25
+6,"B-double, up to 23m in length (no quad axle group)",23,2.5,4.3,565,23m B Double (GML),SA - 23m B Double (GML),14230700,nhvr_hvn_14230700.gpkg,Published,2026-10-22
+6,"B-double, up to 23m in length (no quad axle group)",23,2.5,4.3,261,Victoria's Gazetted B-Double Network,Victoria's gazetted B-Double Network.,12230600,nhvr_hvn_12230600.gpkg,Published,2026-11-26
+3,"B-double, up to 26m in length",26,2.5,4.3,330,Australian Capital Territory B-double Network,ACT - B-Double Network,18000000,nhvr_hvn_18000000.gpkg,Published,2025-09-29
+3,"B-double, up to 26m in length",26,2.5,4.3,5128,GML 25/26m B-double Routes,NSW- 25/26m B-Double GML/CML,11240523,nhvr_hvn_11240523.gpkg,Published,2026-11-25
+3,"B-double, up to 26m in length",26,2.5,4.3,566,26m B Double (GML),SA - 26m B Double (GML),14230701,nhvr_hvn_14230701.gpkg,Published,2026-10-22
+3,"B-double, up to 26m in length",26,2.5,4.3,261,Victoria's Gazetted B-Double Network,Victoria's gazetted B-Double Network.,12230600,nhvr_hvn_12230600.gpkg,Published,2026-11-26
+3,"B-double, up to 26m in length",26,2.5,4.3,261,Victoria's Gazetted B-Double Network,Victoria's gazetted B-Double Network.,12230600,nhvr_hvn_12230600.gpkg,Published,2026-11-27
+3,"B-double, up to 26m in length",26,2.5,4.3,601,Commodity Routes - Grain (B Double GML),SA - Grain (B Double GML),14230750,nhvr_hvn_14230750.gpkg,Published,2026-10-22
+3,"B-double, up to 26m in length",26,2.5,4.3,601,Commodity Routes - Grain (B Double GML),SA - Grain (B Double GML),14230750,nhvr_hvn_14230750.gpkg,Published,2026-10-30
+3,"B-double, up to 26m in length",26,2.5,4.3,602,Commodity Routes - Fertiliser (B Double GML),SA - Fertilizer (B Double GML),14230751,nhvr_hvn_14230751.gpkg,Published,2026-10-22
+3,"B-double, up to 26m in length",26,2.5,4.3,603,Commodity Routes - Hay & Bulk Stock Feed (B Double GML),SA - Hay & Bulk Stock Feed (B Double GML),14230752,nhvr_hvn_14230752.gpkg,Published,2026-10-22
+3,"B-double, up to 26m in length",26,2.5,4.3,604,Commodity Routes - Dairy Milk (B Double GML),SA - Dairy Milk (B Double GML),14230753,nhvr_hvn_14230753.gpkg,Published,2026-10-22
+3,"B-double, up to 26m in length",26,2.5,4.3,606,Commodity Routes - Logging & Timber (B Double GML),SA - Logging & Timber (B Double GML),14230755,nhvr_hvn_14230755.gpkg,Published,2026-10-22
+3,"B-double, up to 26m in length",26,2.5,4.3,607,Commodity Routes - Wine (B Double GML),SA - Wine (B Double GML),14230756,nhvr_hvn_14230756.gpkg,Published,2026-10-22
+3,"B-double, up to 26m in length",26,2.5,4.3,608,Commodity Routes - Wool (B Double GML),SA - Wool (B Double GML),14230757,nhvr_hvn_14230757.gpkg,Published,2026-10-22
+3,"B-double, up to 26m in length",26,2.5,4.3,609,Commodity Routes - Fruit & Veg (B Double GML),SA - Fruit & Veg (B Double GML),14230758,nhvr_hvn_14230758.gpkg,Published,2026-10-22
+3,"B-double, up to 26m in length",26,2.5,4.3,605,Commodity Routes - Livestock (B Double GML),SA - Livestock (B Double GML),14230754,nhvr_hvn_14230754.gpkg,Published,2026-10-22
+550,"B-double, up to 26m in length",26,2.5,4.3,335,Australian Capital Territory HML Network,ACT - HML Network,18000005,nhvr_hvn_18000005.gpkg,Published,
+550,"B-double, up to 26m in length",26,2.5,4.3,5988,HML 25/26m B-double Routes,NSW - 25/26 metre B-double (HML),11240635,nhvr_hvn_11240635.gpkg,Published,2026-11-25
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,330,Australian Capital Territory B-double Network,ACT - B-Double Network,18000000,nhvr_hvn_18000000.gpkg,Published,2025-09-29
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,5128,GML 25/26m B-double Routes,NSW- 25/26m B-Double GML/CML,11240523,nhvr_hvn_11240523.gpkg,Published,2026-11-25
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,4019,B25/26 route (B-Double 25m/26m network),QLD- B-Double (25/26m),13240103,nhvr_hvn_13240103.gpkg,Published,2026-11-26
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,566,26m B Double (GML),SA - 26m B Double (GML),14230701,nhvr_hvn_14230701.gpkg,Published,2026-10-22
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,601,Commodity Routes - Grain (B Double GML),SA - Grain (B Double GML),14230750,nhvr_hvn_14230750.gpkg,Published,2026-10-22
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,261,Victoria's Gazetted B-Double Network,Victoria's gazetted B-Double Network.,12230600,nhvr_hvn_12230600.gpkg,Published,2026-11-26
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,602,Commodity Routes - Fertiliser (B Double GML),SA - Fertilizer (B Double GML),14230751,nhvr_hvn_14230751.gpkg,Published,2026-10-22
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,603,Commodity Routes - Hay & Bulk Stock Feed (B Double GML),SA - Hay & Bulk Stock Feed (B Double GML),14230752,nhvr_hvn_14230752.gpkg,Published,2026-10-22
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,604,Commodity Routes - Dairy Milk (B Double GML),SA - Dairy Milk (B Double GML),14230753,nhvr_hvn_14230753.gpkg,Published,2026-10-22
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,606,Commodity Routes - Logging & Timber (B Double GML),SA - Logging & Timber (B Double GML),14230755,nhvr_hvn_14230755.gpkg,Published,2026-10-22
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,607,Commodity Routes - Wine (B Double GML),SA - Wine (B Double GML),14230756,nhvr_hvn_14230756.gpkg,Published,2026-10-22
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,608,Commodity Routes - Wool (B Double GML),SA - Wool (B Double GML),14230757,nhvr_hvn_14230757.gpkg,Published,2026-10-22
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,609,Commodity Routes - Fruit & Veg (B Double GML),SA - Fruit & Veg (B Double GML),14230758,nhvr_hvn_14230758.gpkg,Published,2026-10-22
+7,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,605,Commodity Routes - Livestock (B Double GML),SA - Livestock (B Double GML),14230754,nhvr_hvn_14230754.gpkg,Published,2026-10-22
+676,B-double (tandem drive axle group and two semi-trailers with tri-axle groups),,2.5,4.3,5128,GML 25/26m B-double Routes,NSW- 25/26m B-Double GML/CML,11240523,nhvr_hvn_11240523.gpkg,Published,
+885,"B-double towing an unladen converter dolly, up to 32.0m in length",32,2.5,4.3,568,36.5m Road Train (GML),SA - 36.5m Road Train (GML),14230703,nhvr_hvn_14230703.gpkg,Published,
+663,"B-double, up to 19m in length, over 52.5t (up to 7 axles in total)",19,2.5,4.3,5982,GHMS network,NSW- GHMS,11240629,nhvr_hvn_11240629.gpkg,Published,
+395,"B-double, up to 19m in length, up to 4.6m in height (by construction), over 50t ",19,2.5,4.6,5126,GML 19m B-double Routes (over 50 tonnes),NSW- 19m B-Double Over 50t,11240521,nhvr_hvn_11240521.gpkg,Published,2026-06-16
+1265,"B-double, up to 19m in length, up to 58.3t",19,,,262,Victoria's Grain Harvest Management Scheme (GHMS) B-Doubles,Victoria's gazetted roads for Grain Harvest Management Scheme (GHMS) B-Doubles,12230601,nhvr_hvn_12230601.gpkg,Published,2026-11-26
+895,"B-double, up to 23m in length",23,2.5,4.3,574,23m B Double (HML),SA - 23m B Double (HML),14230710,nhvr_hvn_14230710.gpkg,Published,2026-10-22
+664,"B-double, up to 23m in length",23,2.5,4.3,5982,GHMS network,NSW- GHMS,11240629,nhvr_hvn_11240629.gpkg,Published,
+664,"B-double, up to 23m in length",23,2.5,4.3,4018,B23 route (B-Double 23m network),QLD- B-Double (23m),13240102,nhvr_hvn_13240102.gpkg,Published,
+664,"B-double, up to 23m in length",23,2.5,4.3,565,23m B Double (GML),SA - 23m B Double (GML),14230700,nhvr_hvn_14230700.gpkg,Published,2025-08-12
+763,"B-double, up to 23m in length (no quad axle group)",23,2.5,4.3,4018,B23 route (B-Double 23m network),QLD- B-Double (23m),13240102,nhvr_hvn_13240102.gpkg,Published,2024-06-11
+408,"B-double, up to 23m in length (no quad axle group), up to 4.6m in height (by construction)",23,2.5,4.6,4018,B23 route (B-Double 23m network),QLD- B-Double (23m),13240102,nhvr_hvn_13240102.gpkg,Published,
+869,"B-double, up to 23m in length, up to 2.75m in width, up to 4.6m in height [hay, wool]",23,2.75,4.6,565,23m B Double (GML),SA - 23m B Double (GML),14230700,nhvr_hvn_14230700.gpkg,Published,
+396,"B-double, up to 23m in length, up to 4.6m in height (by construction)",23,2.5,4.6,5127,GML 23m B-double Routes,NSW- 23m B-Double GML/CML,11240522,nhvr_hvn_11240522.gpkg,Published,
+396,"B-double, up to 23m in length, up to 4.6m in height (by construction)",23,2.5,4.6,565,23m B Double (GML),SA - 23m B Double (GML),14230700,nhvr_hvn_14230700.gpkg,Published,2024-10-21
+894,"B-double, up to 26m in length",26,2.5,4.3,575,26m B Double (HML),SA - 26m B Double (HML),14230711,nhvr_hvn_14230711.gpkg,Published,2026-10-22
+782,"B-double, up to 26m in length",26,2.5,4.3,4019,B25/26 route (B-Double 25m/26m network),QLD- B-Double (25/26m),13240103,nhvr_hvn_13240103.gpkg,Published,2026-08-05
+782,"B-double, up to 26m in length",26,2.5,4.3,566,26m B Double (GML),SA - 26m B Double (GML),14230701,nhvr_hvn_14230701.gpkg,Published,
+662,"B-double, up to 26m in length (9 axles in total)",26,2.5,4.3,5982,GHMS network,NSW- GHMS,11240629,nhvr_hvn_11240629.gpkg,Published,2026-09-11
+896,"B-double, up to 26m in length (commodity)",26,2.5,4.3,575,26m B Double (HML),SA - 26m B Double (HML),14230711,nhvr_hvn_14230711.gpkg,Published,2025-06-16
+764,"B-double, up to 26m in length (no quad axle group)",26,2.5,4.3,4019,B25/26 route (B-Double 25m/26m network),QLD- B-Double (25/26m),13240103,nhvr_hvn_13240103.gpkg,Published,
+409,"B-double, up to 26m in length (no quad axle group), up to 4.6m in height (by construction)",26,2.5,4.6,4019,B25/26 route (B-Double 25m/26m network),QLD- B-Double (25/26m),13240103,nhvr_hvn_13240103.gpkg,Published,2025-08-01
+971,"B-double, up to 26m in length, towing a converter dolly",26,2.5,4.3,568,36.5m Road Train (GML),SA - 36.5m Road Train (GML),14230703,nhvr_hvn_14230703.gpkg,Published,2025-08-05
+739,"B-double, up to 26m in length, towing unladen converter dolly",26,2.5,4.3,4017,RT1 route (Road Train Type 1 network),QLD- PBS 3A (up to type 1 road trains) (RT1),13240101,nhvr_hvn_13240101.gpkg,Published,
+870,"B-double, up to 26m in length, up to 2.75m in width, up to 4.6m in height [hay, wool]",26,2.75,4.6,566,26m B Double (GML),SA - 26m B Double (GML),14230701,nhvr_hvn_14230701.gpkg,Published,2024-10-08
+719,"B-double, up to 26m in length, up to 3.20m in width, up to 4.6m in height",26,3.2,4.6,4017,RT1 route & RT2 route,QLD- PBS 3A (up to type 1 road trains) (RT1),13240101,nhvr_hvn_13240101.gpkg,Published,
+70,"B-double, up to 26m in length, up to 3.5m in width",26,3.5,,619,26.0m Class 3 over dimensional network (3.5m wide),26.0m Class 3 over dimensional network (3.5m wide),14230801,nhvr_hvn_14230801.gpkg,Published,2024-08-30
+39,"B-double, up to 26m in length, up to 4.6m in height",26,2.5,4.6,330,Australian Capital Territory B-double Network,ACT - B-Double Network,18000000,nhvr_hvn_18000000.gpkg,Published,
+39,"B-double, up to 26m in length, up to 4.6m in height",26,2.5,4.6,5128,GML 25/26m B-double Routes,NSW- 25/26m B-Double GML/CML,11240523,nhvr_hvn_11240523.gpkg,Published,2023-12-28
+39,"B-double, up to 26m in length, up to 4.6m in height",26,2.5,4.6,261,Victoria's Gazetted B-Double Network,Victoria's gazetted B-Double Network.,12230600,nhvr_hvn_12230600.gpkg,Published,2023-12-28
+39,"B-double, up to 26m in length, up to 4.6m in height",26,2.5,4.6,566,26m B Double (GML),SA - 26m B Double (GML),14230701,nhvr_hvn_14230701.gpkg,Published,2025-02-20
+413,"B-double, up to 26m in length, up to 4.6m in height (by construction) (commodity freight)",26,2.5,4.6,566,26m B Double (GML),SA - 26m B Double (GML),14230701,nhvr_hvn_14230701.gpkg,Published,
+985,"B-double, up to 26m in length, up to 4.6m in height [baled hay]",26,3,4.6,261,Victoria's Gazetted B-Double Network,Victoria's gazetted B-Double Network.,12230600,nhvr_hvn_12230600.gpkg,Published,2025-08-21
+745,"B-double, up to 26m in length, up to 4.6m in height, up to 4.2m rear overhang, carrying cotton modules",26,2.5,4.6,4019,QLD - Cotton Module Transportation B-double Network,QLD- B-Double (25/26m),13240103,nhvr_hvn_13240103.gpkg,Published,2026-03-03
+709,"B-double, up to 26m in length, up to 4.8m height",26,2.5,4.8,4017,RT1 route & RT2 route,QLD- PBS 3A (up to type 1 road trains) (RT1),13240101,nhvr_hvn_13240101.gpkg,Published,2026-03-03
+1266,"B-double, up to 26m in length, up to 65.6t",26,,,262,Victoria's Grain Harvest Management Scheme (GHMS) B-Doubles,Victoria's gazetted roads for Grain Harvest Management Scheme (GHMS) B-Doubles,12230601,nhvr_hvn_12230601.gpkg,Published,2023-12-01
+674,"B-double, up to 36.5m in length, towing an unladen converter dolly",36.5,2.5,4.3,4995,GML Type 1 A-double Network,NSW- RT Type 1 A-Double GML/CML,11240426,nhvr_hvn_11240426.gpkg,Published,
+576,"Class 3 B-double, up to 19m in length, up to 4.6m in height (by construction), over 50t",19,2.5,4.6,5988,HML 25/26m B-double Routes,NSW - 25/26 metre B-double (HML),11240635,nhvr_hvn_11240635.gpkg,Published,
+577,"Class 3 B-double, up to 23m in length, up to 4.6m in height (by construction)",23,2.5,4.6,5988,HML 25/26m B-double Routes,NSW - 25/26 metre B-double (HML),11240635,nhvr_hvn_11240635.gpkg,Published,2024-12-17
+575,"Class 3 B-double, up to 26m in length, up to 4.6m in height (by construction)",26,2.5,4.6,5988,HML 25/26m B-double Routes,NSW - 25/26 metre B-double (HML),11240635,nhvr_hvn_11240635.gpkg,Published,2026-08-17
+545,"Super B-Double with a Tri-Axle ""B"" trailer and a Tri-Axle ""A"" trailer, up to 101t",30,2.5,4.3,923,Super B-Double Tri-Axle and Tri-axle combinations up to 101.0 tonne,"Victoria's pre-approved-Super B-Double with a Tri-Axle ""B"" trailer 101t",73948338,nhvr_hvn_73948338.gpkg,Published,2026-09-16
+636,"B-double, up to 23m in length, up to 2.70m in width, up to 4.6m in height (Baled Commodities)",23,2.7,4.6,5127,GML 23m B-double Routes,NSW- 23m B-Double GML/CML,11240522,nhvr_hvn_11240522.gpkg,Published,
+657,"B-double, up to 23m in length, up to 2.83m in width, up to 4.6m in height (Drought Assistance)",23,2.83,4.6,5127,GML 23m B-double Routes,NSW- 23m B-Double GML/CML,11240522,nhvr_hvn_11240522.gpkg,Published,
+2010,"B-double, up to 26m in length (upto 8t steer, upto 21t trailer tri-axle groups)",26,2.5,4.3,5985,ZEHV B-double (M1 and M2),NSW - ZEHV B-Double (M1 & M2) GML/CML Network,11240632,nhvr_hvn_11240632.gpkg,Published,2026-11-25
+2011,"B-double, up to 26m in length (upto 8t steer, upto 22.5t trailer tri-axle groups)",26,2.5,4.3,5987,ZEHV B-double (M3),NSW - ZEHV B-Double (M3) HML Network,11240634,nhvr_hvn_11240634.gpkg,Published,2026-11-25
+634,"B-double, up to 26m in length, up to 2.70m in width, up to 4.6m in height (Baled Commodities)",26,2.7,4.6,5128,GML 25/26m B-double Routes,NSW- 25/26m B-Double GML/CML,11240523,nhvr_hvn_11240523.gpkg,Published,2025-07-30
+634,"B-double, up to 26m in length, up to 2.70m in width, up to 4.6m in height (Baled Commodities)",26,2.7,4.6,261,Victoria's Gazetted B-Double Network,Victoria's gazetted B-Double Network.,12230600,nhvr_hvn_12230600.gpkg,Published,
+655,"B-double, up to 26m in length, up to 2.83m in width, up to 4.6m in height (Drought Assistance)",26,2.83,4.6,5128,GML 25/26m B-double Routes,NSW- 25/26m B-Double GML/CML,11240523,nhvr_hvn_11240523.gpkg,Published,
+2438,"Prime mover towing a semitrailer and dolly, up to 26.0m in length, up to 3.5m in width",26,3.5,,619,26.0m Class 3 over dimensional network (3.5m wide),26.0m Class 3 over dimensional network (3.5m wide),14230801,nhvr_hvn_14230801.gpkg,Published,2025-08-28
+547,"Super B-Double with a Quad Axle ""B"" trailer and a Quad Axle ""A"" trailer, up to 108t",30,2.5,4.3,925,Super B-Double Quad-axle and Quad-axle combinations up to 108.0 tonnes,"Victoria's pre-approved-Super B-Double with a Quad Axle ""B"" trailer 108t",78697287,nhvr_hvn_78697287.gpkg,Published,2026-09-16
+548,"Super B-Double with a Quad Axle ""B"" trailer and a Quad Axle ""A"" trailer, up to 117t",30,2.5,4.3,926,Super B-Double Quad-axle and Quad-axle combinations up to 117.0 tonnes,"Victoria's pre-approved-Super B-Double with a Quad Axle ""B"" trailer 117t",58808966,nhvr_hvn_58808966.gpkg,Published,2026-09-16
+546,"Super B-Double with a Quad Axle ""B"" trailer and a Tri-Axle ""A"" trailer, up to 109t",30,2.5,4.3,924,Super B-Double Quad-axle and Tri-axle combinations up to 109.0 tonnes,"Victoria's pre-approved-Super B-Double with a Quad Axle ""B"" trailer 109t",76818319,nhvr_hvn_76818319.gpkg,Published,2026-09-16

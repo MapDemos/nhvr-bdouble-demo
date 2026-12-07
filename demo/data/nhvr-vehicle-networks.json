@@ -1,0 +1,683 @@
+{
+ "4": {
+  "name": "B-double, up to 19m in length, over 50.5t",
+  "length_m": 19.0,
+  "network_ids": [
+   330,
+   5126,
+   565,
+   261
+  ],
+  "bbox": [
+   129.000619,
+   -38.859351,
+   153.611735,
+   -25.993393
+  ]
+ },
+ "5": {
+  "name": "B-double, up to 23m in length",
+  "length_m": 23.0,
+  "network_ids": [
+   330,
+   5127,
+   565,
+   261
+  ],
+  "bbox": [
+   129.000619,
+   -38.859351,
+   153.611735,
+   -25.993393
+  ]
+ },
+ "6": {
+  "name": "B-double, up to 23m in length (no quad axle group)",
+  "length_m": 23.0,
+  "network_ids": [
+   330,
+   5127,
+   4018,
+   565,
+   261
+  ],
+  "bbox": [
+   129.000619,
+   -38.859351,
+   153.611735,
+   -12.622146
+  ]
+ },
+ "3": {
+  "name": "B-double, up to 26m in length",
+  "length_m": 26.0,
+  "network_ids": [
+   330,
+   5128,
+   566,
+   261,
+   601,
+   602,
+   603,
+   604,
+   606,
+   607,
+   608,
+   609,
+   605
+  ],
+  "bbox": [
+   129.000619,
+   -38.859351,
+   153.611735,
+   -25.993393
+  ]
+ },
+ "550": {
+  "name": "B-double, up to 26m in length",
+  "length_m": 26.0,
+  "network_ids": [
+   335,
+   5988
+  ],
+  "bbox": [
+   141.00114,
+   -37.389024,
+   153.611735,
+   -28.161075
+  ]
+ },
+ "7": {
+  "name": "B-double, up to 26m in length (no quad axle group)",
+  "length_m": 26.0,
+  "network_ids": [
+   330,
+   5128,
+   4019,
+   566,
+   601,
+   261,
+   602,
+   603,
+   604,
+   606,
+   607,
+   608,
+   609,
+   605
+  ],
+  "bbox": [
+   129.000619,
+   -38.859351,
+   153.611735,
+   -12.622146
+  ]
+ },
+ "676": {
+  "name": "B-double (tandem drive axle group and two semi-trailers with tri-axle groups)",
+  "length_m": null,
+  "network_ids": [
+   5128
+  ],
+  "bbox": [
+   141.00114,
+   -37.420091,
+   153.611735,
+   -28.161075
+  ]
+ },
+ "885": {
+  "name": "B-double towing an unladen converter dolly, up to 32.0m in length",
+  "length_m": 32.0,
+  "network_ids": [
+   568
+  ],
+  "bbox": [
+   129.001816,
+   -38.038167,
+   141.002547,
+   -25.993393
+  ]
+ },
+ "663": {
+  "name": "B-double, up to 19m in length, over 52.5t (up to 7 axles in total)",
+  "length_m": 19.0,
+  "network_ids": [
+   5982
+  ],
+  "bbox": [
+   143.392068,
+   -36.089955,
+   153.611735,
+   -28.462823
+  ]
+ },
+ "395": {
+  "name": "B-double, up to 19m in length, up to 4.6m in height (by construction), over 50t ",
+  "length_m": 19.0,
+  "network_ids": [
+   5126
+  ],
+  "bbox": [
+   141.00114,
+   -37.420091,
+   153.611735,
+   -28.161075
+  ]
+ },
+ "1265": {
+  "name": "B-double, up to 19m in length, up to 58.3t",
+  "length_m": 19.0,
+  "network_ids": [
+   262
+  ],
+  "bbox": [
+   140.961835,
+   -38.859351,
+   149.748773,
+   -34.05514
+  ]
+ },
+ "895": {
+  "name": "B-double, up to 23m in length",
+  "length_m": 23.0,
+  "network_ids": [
+   574
+  ],
+  "bbox": [
+   129.001816,
+   -38.056195,
+   141.002547,
+   -25.993393
+  ]
+ },
+ "664": {
+  "name": "B-double, up to 23m in length",
+  "length_m": 23.0,
+  "network_ids": [
+   5982,
+   4018,
+   565
+  ],
+  "bbox": [
+   129.000619,
+   -38.056195,
+   153.611735,
+   -12.622146
+  ]
+ },
+ "763": {
+  "name": "B-double, up to 23m in length (no quad axle group)",
+  "length_m": 23.0,
+  "network_ids": [
+   4018
+  ],
+  "bbox": [
+   137.996127,
+   -28.999183,
+   153.520214,
+   -12.622146
+  ]
+ },
+ "408": {
+  "name": "B-double, up to 23m in length (no quad axle group), up to 4.6m in height (by construction)",
+  "length_m": 23.0,
+  "network_ids": [
+   4018
+  ],
+  "bbox": [
+   137.996127,
+   -28.999183,
+   153.520214,
+   -12.622146
+  ]
+ },
+ "869": {
+  "name": "B-double, up to 23m in length, up to 2.75m in width, up to 4.6m in height [hay, wool]",
+  "length_m": 23.0,
+  "network_ids": [
+   565
+  ],
+  "bbox": [
+   129.000619,
+   -38.056195,
+   141.002547,
+   -25.993393
+  ]
+ },
+ "396": {
+  "name": "B-double, up to 23m in length, up to 4.6m in height (by construction)",
+  "length_m": 23.0,
+  "network_ids": [
+   5127,
+   565
+  ],
+  "bbox": [
+   129.000619,
+   -38.056195,
+   153.611735,
+   -25.993393
+  ]
+ },
+ "894": {
+  "name": "B-double, up to 26m in length",
+  "length_m": 26.0,
+  "network_ids": [
+   575
+  ],
+  "bbox": [
+   129.001816,
+   -38.056195,
+   141.002547,
+   -25.993393
+  ]
+ },
+ "782": {
+  "name": "B-double, up to 26m in length",
+  "length_m": 26.0,
+  "network_ids": [
+   4019,
+   566
+  ],
+  "bbox": [
+   129.001816,
+   -38.056195,
+   153.520214,
+   -12.622146
+  ]
+ },
+ "662": {
+  "name": "B-double, up to 26m in length (9 axles in total)",
+  "length_m": 26.0,
+  "network_ids": [
+   5982
+  ],
+  "bbox": [
+   143.392068,
+   -36.089955,
+   153.611735,
+   -28.462823
+  ]
+ },
+ "896": {
+  "name": "B-double, up to 26m in length (commodity)",
+  "length_m": 26.0,
+  "network_ids": [
+   575
+  ],
+  "bbox": [
+   129.001816,
+   -38.056195,
+   141.002547,
+   -25.993393
+  ]
+ },
+ "764": {
+  "name": "B-double, up to 26m in length (no quad axle group)",
+  "length_m": 26.0,
+  "network_ids": [
+   4019
+  ],
+  "bbox": [
+   137.996127,
+   -28.999183,
+   153.520214,
+   -12.622146
+  ]
+ },
+ "409": {
+  "name": "B-double, up to 26m in length (no quad axle group), up to 4.6m in height (by construction)",
+  "length_m": 26.0,
+  "network_ids": [
+   4019
+  ],
+  "bbox": [
+   137.996127,
+   -28.999183,
+   153.520214,
+   -12.622146
+  ]
+ },
+ "971": {
+  "name": "B-double, up to 26m in length, towing a converter dolly",
+  "length_m": 26.0,
+  "network_ids": [
+   568
+  ],
+  "bbox": [
+   129.001816,
+   -38.038167,
+   141.002547,
+   -25.993393
+  ]
+ },
+ "739": {
+  "name": "B-double, up to 26m in length, towing unladen converter dolly",
+  "length_m": 26.0,
+  "network_ids": [
+   4017
+  ],
+  "bbox": [
+   137.996127,
+   -28.999183,
+   153.148414,
+   -12.622146
+  ]
+ },
+ "870": {
+  "name": "B-double, up to 26m in length, up to 2.75m in width, up to 4.6m in height [hay, wool]",
+  "length_m": 26.0,
+  "network_ids": [
+   566
+  ],
+  "bbox": [
+   129.001816,
+   -38.056195,
+   141.002547,
+   -25.993393
+  ]
+ },
+ "719": {
+  "name": "B-double, up to 26m in length, up to 3.20m in width, up to 4.6m in height",
+  "length_m": 26.0,
+  "network_ids": [
+   4017
+  ],
+  "bbox": [
+   137.996127,
+   -28.999183,
+   153.148414,
+   -12.622146
+  ]
+ },
+ "70": {
+  "name": "B-double, up to 26m in length, up to 3.5m in width",
+  "length_m": 26.0,
+  "network_ids": [
+   619
+  ],
+  "bbox": [
+   129.002521,
+   -36.344094,
+   141.000877,
+   -25.998599
+  ]
+ },
+ "39": {
+  "name": "B-double, up to 26m in length, up to 4.6m in height",
+  "length_m": 26.0,
+  "network_ids": [
+   330,
+   5128,
+   261,
+   566
+  ],
+  "bbox": [
+   129.001816,
+   -38.859351,
+   153.611735,
+   -25.993393
+  ]
+ },
+ "413": {
+  "name": "B-double, up to 26m in length, up to 4.6m in height (by construction) (commodity freight)",
+  "length_m": 26.0,
+  "network_ids": [
+   566
+  ],
+  "bbox": [
+   129.001816,
+   -38.056195,
+   141.002547,
+   -25.993393
+  ]
+ },
+ "985": {
+  "name": "B-double, up to 26m in length, up to 4.6m in height [baled hay]",
+  "length_m": 26.0,
+  "network_ids": [
+   261
+  ],
+  "bbox": [
+   140.961835,
+   -38.859351,
+   149.748773,
+   -34.05514
+  ]
+ },
+ "745": {
+  "name": "B-double, up to 26m in length, up to 4.6m in height, up to 4.2m rear overhang, carrying cotton modules",
+  "length_m": 26.0,
+  "network_ids": [
+   4019
+  ],
+  "bbox": [
+   137.996127,
+   -28.999183,
+   153.520214,
+   -12.622146
+  ]
+ },
+ "709": {
+  "name": "B-double, up to 26m in length, up to 4.8m height",
+  "length_m": 26.0,
+  "network_ids": [
+   4017
+  ],
+  "bbox": [
+   137.996127,
+   -28.999183,
+   153.148414,
+   -12.622146
+  ]
+ },
+ "1266": {
+  "name": "B-double, up to 26m in length, up to 65.6t",
+  "length_m": 26.0,
+  "network_ids": [
+   262
+  ],
+  "bbox": [
+   140.961835,
+   -38.859351,
+   149.748773,
+   -34.05514
+  ]
+ },
+ "674": {
+  "name": "B-double, up to 36.5m in length, towing an unladen converter dolly",
+  "length_m": 36.5,
+  "network_ids": [
+   4995
+  ],
+  "bbox": [
+   141.00114,
+   -36.122209,
+   153.611735,
+   -28.161075
+  ]
+ },
+ "576": {
+  "name": "Class 3 B-double, up to 19m in length, up to 4.6m in height (by construction), over 50t",
+  "length_m": 19.0,
+  "network_ids": [
+   5988
+  ],
+  "bbox": [
+   141.00114,
+   -37.389024,
+   153.611735,
+   -28.161075
+  ]
+ },
+ "577": {
+  "name": "Class 3 B-double, up to 23m in length, up to 4.6m in height (by construction)",
+  "length_m": 23.0,
+  "network_ids": [
+   5988
+  ],
+  "bbox": [
+   141.00114,
+   -37.389024,
+   153.611735,
+   -28.161075
+  ]
+ },
+ "575": {
+  "name": "Class 3 B-double, up to 26m in length, up to 4.6m in height (by construction)",
+  "length_m": 26.0,
+  "network_ids": [
+   5988
+  ],
+  "bbox": [
+   141.00114,
+   -37.389024,
+   153.611735,
+   -28.161075
+  ]
+ },
+ "545": {
+  "name": "Super B-Double with a Tri-Axle \"B\" trailer and a Tri-Axle \"A\" trailer, up to 101t",
+  "length_m": 30.0,
+  "network_ids": [
+   923
+  ],
+  "bbox": [
+   141.627389,
+   -38.485372,
+   147.076625,
+   -36.461504
+  ]
+ },
+ "636": {
+  "name": "B-double, up to 23m in length, up to 2.70m in width, up to 4.6m in height (Baled Commodities)",
+  "length_m": 23.0,
+  "network_ids": [
+   5127
+  ],
+  "bbox": [
+   141.00114,
+   -37.420091,
+   153.611735,
+   -28.161075
+  ]
+ },
+ "657": {
+  "name": "B-double, up to 23m in length, up to 2.83m in width, up to 4.6m in height (Drought Assistance)",
+  "length_m": 23.0,
+  "network_ids": [
+   5127
+  ],
+  "bbox": [
+   141.00114,
+   -37.420091,
+   153.611735,
+   -28.161075
+  ]
+ },
+ "2010": {
+  "name": "B-double, up to 26m in length (upto 8t steer, upto 21t trailer tri-axle groups)",
+  "length_m": 26.0,
+  "network_ids": [
+   5985
+  ],
+  "bbox": [
+   141.00114,
+   -37.389024,
+   153.611735,
+   -28.161075
+  ]
+ },
+ "2011": {
+  "name": "B-double, up to 26m in length (upto 8t steer, upto 22.5t trailer tri-axle groups)",
+  "length_m": 26.0,
+  "network_ids": [
+   5987
+  ],
+  "bbox": [
+   141.00114,
+   -37.388936,
+   153.611735,
+   -28.161075
+  ]
+ },
+ "634": {
+  "name": "B-double, up to 26m in length, up to 2.70m in width, up to 4.6m in height (Baled Commodities)",
+  "length_m": 26.0,
+  "network_ids": [
+   5128,
+   261
+  ],
+  "bbox": [
+   140.961835,
+   -38.859351,
+   153.611735,
+   -28.161075
+  ]
+ },
+ "655": {
+  "name": "B-double, up to 26m in length, up to 2.83m in width, up to 4.6m in height (Drought Assistance)",
+  "length_m": 26.0,
+  "network_ids": [
+   5128
+  ],
+  "bbox": [
+   141.00114,
+   -37.420091,
+   153.611735,
+   -28.161075
+  ]
+ },
+ "2438": {
+  "name": "Prime mover towing a semitrailer and dolly, up to 26.0m in length, up to 3.5m in width",
+  "length_m": 26.0,
+  "network_ids": [
+   619
+  ],
+  "bbox": [
+   129.002521,
+   -36.344094,
+   141.000877,
+   -25.998599
+  ]
+ },
+ "547": {
+  "name": "Super B-Double with a Quad Axle \"B\" trailer and a Quad Axle \"A\" trailer, up to 108t",
+  "length_m": 30.0,
+  "network_ids": [
+   925
+  ],
+  "bbox": [
+   141.627389,
+   -38.485372,
+   147.076625,
+   -36.461504
+  ]
+ },
+ "548": {
+  "name": "Super B-Double with a Quad Axle \"B\" trailer and a Quad Axle \"A\" trailer, up to 117t",
+  "length_m": 30.0,
+  "network_ids": [
+   926
+  ],
+  "bbox": [
+   141.627389,
+   -38.485372,
+   147.076625,
+   -36.461504
+  ]
+ },
+ "546": {
+  "name": "Super B-Double with a Quad Axle \"B\" trailer and a Tri-Axle \"A\" trailer, up to 109t",
+  "length_m": 30.0,
+  "network_ids": [
+   924
+  ],
+  "bbox": [
+   141.627389,
+   -38.485372,
+   147.076625,
+   -36.461504
+  ]
+ }
+}

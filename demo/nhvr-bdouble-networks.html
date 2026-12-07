@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NHVR B-double networks</title>
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <script src="https://api.mapbox.com/mapbox-gl-js/v3.18.0/mapbox-gl.js"></script>
+  <link href="https://api.mapbox.com/mapbox-gl-js/v3.18.0/mapbox-gl.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    /* theme variables and base styles (previously from a shared stylesheet) */
+    :root { --tarmac: #0b0f14; --glass: rgba(13, 18, 25, 0.72); --hairline: rgba(255, 255, 255, 0.10); --amber: #ffb000; --ink: #eef2f6; --muted: rgba(238, 242, 246, 0.55); }
+    body { margin: 0; padding: 0; background: var(--tarmac); color: var(--ink); font-family: 'IBM Plex Mono', ui-monospace, monospace; }
+    .mapboxgl-ctrl-group { background: var(--glass) !important; -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%); border: 1px solid var(--hairline) !important; border-radius: 12px !important; box-shadow: 0 10px 34px rgba(0, 0, 0, 0.5) !important; overflow: hidden; }
+    .mapboxgl-ctrl-group button { width: 36px; height: 36px; background: transparent !important; }
+    .mapboxgl-ctrl-group button + button { border-top: 1px solid var(--hairline) !important; }
+    * { box-sizing: border-box; }
+    body { font-size: 13px; }
+    #map { position: absolute; inset: 0; }
+
+    /* Tarmac Glass panel: frosted dark glass, hairline border, Bebas title in amber, mono body */
+    .panel {
+      position: absolute; top: 18px; left: 18px; z-index: 2; width: 330px; max-width: calc(100% - 36px);
+      max-height: calc(100% - 36px); overflow: auto; padding: 14px 16px; border-radius: 14px;
+      background: var(--glass); -webkit-backdrop-filter: blur(22px) saturate(140%); backdrop-filter: blur(22px) saturate(140%);
+      border: 1px solid var(--hairline); box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+    }
+    .panel h1 { margin: 0; font: 400 28px/0.95 'Bebas Neue', sans-serif; letter-spacing: 1.5px; color: var(--amber); }
+    .panel .sub { margin: 3px 0 12px; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .panel label { display: block; margin: 0 0 5px; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .panel select {
+      width: 100%; padding: 8px 10px; border-radius: 7px; font: 600 12px 'IBM Plex Mono', monospace; letter-spacing: 0.04em;
+      color: var(--ink); background: rgba(255, 255, 255, 0.05); border: 1px solid var(--hairline); cursor: pointer;
+    }
+    .panel select:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.22); }
+    .panel select:focus-visible { outline: none; border-color: var(--amber); box-shadow: 0 0 16px rgba(255, 176, 0, 0.35); }
+    .panel select option { background: #0d1219; color: var(--ink); }
+    #info { margin-top: 8px; font-size: 11px; color: var(--muted); }
+    #zoomHint { display: none; margin-top: 10px; padding: 7px 10px; border-radius: 8px; font-size: 11px; color: var(--amber); box-shadow: inset 0 0 0 1px rgba(255, 176, 0, 0.5); background: rgba(255, 176, 0, 0.08); }
+    .legend { margin: 14px 0 4px; padding-top: 12px; border-top: 1px solid var(--hairline); font-size: 12px; }
+    .legend div { display: flex; align-items: center; gap: 9px; margin: 5px 0; }
+    .swatch { width: 28px; height: 5px; border-radius: 3px; flex: none; }
+    .dia { width: 11px; height: 11px; transform: rotate(45deg) scale(.8); flex: none; margin: 0 5px; border: 1.5px solid #fff; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.25); }
+
+    /* map controls pick up the glass look from tarmac-glass.css; just make the icons light */
+    .mapboxgl-ctrl-group button .mapboxgl-ctrl-icon { filter: invert(1) brightness(1.7); opacity: 0.8; }
+
+    /* popups */
+    .mapboxgl-popup-content {
+      padding: 13px 15px; border-radius: 12px; max-width: 300px; max-height: 320px; overflow: auto;
+      font: 400 12px/1.5 'IBM Plex Mono', monospace; color: var(--ink);
+      background: var(--glass); -webkit-backdrop-filter: blur(22px) saturate(140%); backdrop-filter: blur(22px) saturate(140%);
+      border: 1px solid var(--hairline); box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+    }
+    .mapboxgl-popup-content .ttl { font: 400 22px/0.95 'Bebas Neue', sans-serif; letter-spacing: 1.5px; color: var(--amber); padding-right: 14px; }
+    .mapboxgl-popup-content .seg { margin-top: 3px; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .mapboxgl-popup-content .banner { display: inline-block; margin-top: 10px; padding: 4px 10px 3px; border-radius: 7px; font: 400 15px/1 'Bebas Neue', sans-serif; letter-spacing: 1.5px; }
+    .mapboxgl-popup-content .desc { margin-top: 9px; padding-top: 9px; border-top: 1px solid var(--hairline); color: rgba(238, 242, 246, 0.85); }
+    .mapboxgl-popup-content .desc p { margin: 0 0 7px; }
+    .mapboxgl-popup-content .desc ul, .mapboxgl-popup-content .desc ol { margin: 0 0 7px; padding-left: 18px; }
+    .mapboxgl-popup-content .desc a { color: var(--amber); word-break: break-all; }
+    .mapboxgl-popup-content .desc table { border-collapse: collapse; width: 100%; font-size: 11px; }
+    .mapboxgl-popup-content .desc th, .mapboxgl-popup-content .desc td { padding: 3px 6px; border: 1px solid var(--hairline); text-align: left; vertical-align: top; }
+    .mapboxgl-popup-close-button { color: var(--muted); font-size: 20px; padding: 2px 8px; }
+    .mapboxgl-popup-close-button:hover { color: var(--ink); background: transparent; }
+    .mapboxgl-popup-anchor-bottom .mapboxgl-popup-tip, .mapboxgl-popup-anchor-bottom-left .mapboxgl-popup-tip, .mapboxgl-popup-anchor-bottom-right .mapboxgl-popup-tip { border-top-color: rgba(13, 18, 25, 0.9); }
+    .mapboxgl-popup-anchor-top .mapboxgl-popup-tip, .mapboxgl-popup-anchor-top-left .mapboxgl-popup-tip, .mapboxgl-popup-anchor-top-right .mapboxgl-popup-tip { border-bottom-color: rgba(13, 18, 25, 0.9); }
+    .mapboxgl-popup-anchor-left .mapboxgl-popup-tip { border-right-color: rgba(13, 18, 25, 0.9); }
+    .mapboxgl-popup-anchor-right .mapboxgl-popup-tip { border-left-color: rgba(13, 18, 25, 0.9); }
+  </style>
+</head>
+
+<body>
+  <div id="map"></div>
+  <div class="panel">
+    <h1>NHVR B-double networks</h1>
+    <div class="sub">National heavy vehicle network</div>
+    <label for="vehicle">Vehicle</label>
+    <select id="vehicle"></select>
+    <div id="info"></div>
+    <div id="zoomHint">Simplified overview. Zoom in (6+) for full detail.</div>
+    <div class="legend">
+      <div><span class="swatch" style="background:#22ff88"></span>Approved</div>
+      <div><span class="swatch" style="background:#ffb020"></span>Approved with conditions</div>
+      <div><span class="swatch" style="background:#ff3b4a"></span>Restricted</div>
+      <div><span class="dia" style="background:#ff3b4a"></span><span class="dia" style="background:#ffb020"></span><span class="dia" style="background:#22ff88"></span>Structures (bridge, culvert, etc.): restricted/conditions from zoom 9, approved from zoom 12</div>
+      <div><span class="dia" style="background:#ff3b4a"></span>Restrictions (turns, level crossings, weight/speed limits): from zoom 10</div>
+    </div>
+  </div>
+</body>
+<script>
+  // ---- Configuration: set these before opening the page ----
+  // Public token (starts with pk.). Create one at https://account.mapbox.com and restrict it by URL.
+  mapboxgl.accessToken = 'YOUR_MAPBOX_PUBLIC_TOKEN';
+  // Public tileset used by the demo (inspect it: https://console.mapbox.com/studio/tilesets/kenji-shima.nhvr-bdouble).
+  // To use your own copy built with tileset/upload.sh, replace 'kenji-shima' with your Mapbox username.
+  const TILESET = 'mapbox://kenji-shima.nhvr-bdouble';
+  const ACCESS_COLOR = ['match', ['get', 'access_code'],
+    'Approved', '#22ff88',
+    'Approved with Conditions', '#ffb020',
+    'Restricted', '#ff3b4a',
+    '#6b7280'];
+  const ROAD_LAYERS = ['nhvr-national', 'nhvr-overview', 'nhvr-roads'].flatMap((id) => [id + '-glow', id]);
+  const GLOW_WIDTH = ['interpolate', ['linear'], ['zoom'], 0, 2, 6, 3, 10, 4.5, 14, 10, 16, 16];
+  const LINE_WIDTH = ['interpolate', ['linear'], ['zoom'], 0, 0.5, 6, 0.8, 10, 1.8, 14, 4, 16, 7];
+
+  let map;
+  let vehicles = {};
+
+  // Each feature carries networks = "|330|5126|565|". A road is shown when any selected network id is in it.
+  const networkFilter = (ids) => ids === null ? null
+    : ['any', ...ids.map((id) => ['in', `|${id}|`, ['get', 'networks']])];
+
+  const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  // The NHVR conditions text is HTML from their CMS (<p>, <ul>, <strong>, &nbsp;, even tables). Keep a small safe
+  // subset so it renders as formatted text instead of showing the tags: drop every other tag (keeping its text),
+  // strip all attributes (only http/mailto links survive), turn &nbsp; into plain spaces and remove empty paragraphs.
+  const ALLOWED_TAGS = new Set(['P', 'BR', 'STRONG', 'B', 'EM', 'I', 'UL', 'OL', 'LI', 'A', 'TABLE', 'THEAD', 'TBODY', 'TR', 'TH', 'TD']);
+  const cleanHtml = (html) => {
+    const doc = new DOMParser().parseFromString(String(html ?? ''), 'text/html');
+    const walk = (node) => {
+      [...node.childNodes].forEach((n) => {
+        if (n.nodeType === 3) { n.nodeValue = n.nodeValue.replace(/\u00a0/g, ' '); return; }
+        if (n.nodeType !== 1) { n.remove(); return; }
+        walk(n);
+        if (['SCRIPT', 'STYLE'].includes(n.tagName)) { n.remove(); return; }
+        if (!ALLOWED_TAGS.has(n.tagName)) { n.replaceWith(...n.childNodes); return; }
+        const href = n.tagName === 'A' ? n.getAttribute('href') : null;
+        [...n.attributes].forEach((a) => n.removeAttribute(a.name));
+        if (href && /^(https?:|mailto:)/i.test(href)) { n.setAttribute('href', href); n.setAttribute('target', '_blank'); n.setAttribute('rel', 'noopener noreferrer'); }
+      });
+    };
+    walk(doc.body);
+    doc.body.querySelectorAll('p').forEach((p) => { if (!p.textContent.trim() && !p.querySelector('table')) p.remove(); });
+    return doc.body.innerHTML;
+  };
+
+  // Same content as the NHVR map's point panel: "<asset> on <road>", segment id, coloured access banner, conditions.
+  const BANNER = { 'Approved': '#22ff88', 'Approved with Conditions': '#ffb020', 'Restricted': '#ff3b4a' };
+  // Works for both structures (asset_type, road_name, access_description) and rule points such as turn restrictions
+  // (title, category, subcategory, description).
+  const popupHtml = (p) => {
+    const code = p.access_code || (!p.asset_type && p.title ? 'Restricted' : '');
+    const bg = BANNER[code] || '#8a929b';
+    const fg = code === 'Restricted' ? '#fff' : '#0b0f14';
+    const desc = cleanHtml(p.access_description || p.description || '');
+    const isRule = !p.asset_type && p.title;
+    const ttl = isRule ? p.title : `${p.asset_type || 'Structure'}${p.road_name ? ` on ${p.road_name}` : ''}`;
+    const sub = isRule ? [p.category, p.subcategory].filter((s) => s && s !== p.title).join(' · ')
+      : (p.road_segment_id ? `Segment ${p.road_segment_id}` : '');
+    return `<div class="ttl">${esc(ttl)}</div>` +
+      (sub ? `<div class="seg">${esc(sub)}</div>` : '') +
+      `<div class="banner" style="background:${bg};color:${fg}">${esc(code || 'Unknown')}</div>` +
+      (desc ? `<div class="desc">${desc}</div>` : '');
+  };
+
+  const selectedIds = () => {
+    const v = document.getElementById('vehicle').value;
+    return v === 'all' ? null : vehicles[v].network_ids;
+  };
+
+  const AUSTRALIA = [112.5, -44, 154, -10];
+
+  // Fit the map to the union of the selected vehicle's networks (bbox precomputed per vehicle).
+  const fitVehicle = (animate = true) => {
+    const v = document.getElementById('vehicle').value;
+    const bbox = v === 'all' ? AUSTRALIA : vehicles[v].bbox;
+    if (!bbox) return;
+    const panel = document.querySelector('.panel').getBoundingClientRect();
+    const wide = window.innerWidth > 700;
+    map.fitBounds([[bbox[0], bbox[1]], [bbox[2], bbox[3]]], {
+      padding: { top: 40, bottom: 40, right: 40, left: wide ? panel.right + 20 : 40 },
+      maxZoom: 12, animate, duration: 1200,
+    });
+  };
+
+  const applyVehicle = () => {
+    const ids = selectedIds();
+    const f = networkFilter(ids);
+    ROAD_LAYERS.forEach((l) => map.setFilter(l, f));
+    const assetF = (codes) => ['all', ['match', ['get', 'access_code'], codes, true, false], ...(f ? [f] : [])];
+    map.setFilter('nhvr-assets', assetF(['Restricted', 'Approved with Conditions']));
+    map.setFilter('nhvr-assets-approved', assetF(['Approved']));
+    map.setFilter('nhvr-features', f);
+    document.getElementById('info').textContent = ids === null
+      ? 'Showing every network (34).'
+      : `${ids.length} network${ids.length === 1 ? '' : 's'} for this vehicle: ${ids.join(', ')}`;
+  };
+
+  const updateZoomHint = () => {
+    document.getElementById('zoomHint').style.display = map.getZoom() < 6 ? 'block' : 'none';
+  };
+
+  // Draw the structure icons (diamond sign + glyph per asset type) so no external sprite is needed.
+  const ASSET_TYPES = ['Bridge', 'Culvert', 'Cattle Grid', 'Level Crossing', 'Gantry', 'Marketplace Livestock', 'Rest Area', 'Other'];
+  const ASSET_FILL = { 'Approved': '#22ff88', 'Approved with Conditions': '#ffb020', 'Restricted': '#ff3b4a' };
+  const GLYPH_INK = { 'Approved': '#0b2a18', 'Approved with Conditions': '#3a2300', 'Restricted': '#fff' };
+  const drawGlyph = (c, type, ink) => {
+    c.strokeStyle = ink; c.fillStyle = ink; c.lineWidth = 3; c.lineCap = 'round';
+    c.beginPath();
+    if (type === 'Bridge') { c.moveTo(14, 14); c.quadraticCurveTo(20, 24, 14, 26); c.moveTo(26, 14); c.quadraticCurveTo(20, 24, 26, 26); c.moveTo(11, 20); c.lineTo(29, 20); c.stroke(); }
+    else if (type === 'Culvert') { c.arc(20, 22, 7, Math.PI, 0); c.moveTo(13, 22); c.lineTo(13, 28); c.moveTo(27, 22); c.lineTo(27, 28); c.stroke(); }
+    else if (type === 'Cattle Grid') { [14, 20, 26].forEach((x) => { c.moveTo(x, 13); c.lineTo(x, 27); }); c.stroke(); }
+    else if (type === 'Level Crossing') { c.moveTo(14, 14); c.lineTo(26, 26); c.moveTo(26, 14); c.lineTo(14, 26); c.stroke(); }
+    else if (type === 'Gantry') { c.moveTo(12, 28); c.lineTo(12, 14); c.lineTo(28, 14); c.lineTo(28, 28); c.stroke(); }
+    else { c.arc(20, 20, 4, 0, Math.PI * 2); c.fill(); }
+  };
+  // Rule points (hvn_feature_points): turn restrictions, level crossings, bridge limits, speed limits, ...
+  const FEATURE_KINDS = ['turn', 'rail', 'bridge', 'speed', 'other'];
+  const FEATURE_FILL = ASSET_FILL;
+  const drawFeatureGlyph = (c, kind, ink) => {
+    c.strokeStyle = ink; c.fillStyle = ink; c.lineWidth = 3; c.lineCap = 'round'; c.lineJoin = 'round';
+    c.beginPath();
+    if (kind === 'turn') { c.moveTo(16, 28); c.lineTo(16, 17); c.lineTo(26, 17); c.stroke(); c.beginPath(); c.moveTo(22, 12); c.lineTo(27, 17); c.lineTo(22, 22); c.stroke(); }
+    else if (kind === 'rail') { c.moveTo(14, 14); c.lineTo(26, 26); c.moveTo(26, 14); c.lineTo(14, 26); c.stroke(); }
+    else if (kind === 'bridge') { c.moveTo(14, 14); c.quadraticCurveTo(20, 24, 14, 26); c.moveTo(26, 14); c.quadraticCurveTo(20, 24, 26, 26); c.moveTo(11, 20); c.lineTo(29, 20); c.stroke(); }
+    else if (kind === 'speed') { c.arc(20, 21, 8, Math.PI, 0); c.moveTo(20, 21); c.lineTo(25, 15); c.stroke(); }
+    else { c.moveTo(20, 12); c.lineTo(20, 22); c.stroke(); c.beginPath(); c.arc(20, 28, 1.8, 0, Math.PI * 2); c.fill(); }
+  };
+  const addFeatureIcons = () => {
+    FEATURE_KINDS.forEach((kind) => Object.entries(FEATURE_FILL).forEach(([code, color]) => {
+      const cv = document.createElement('canvas'); cv.width = cv.height = 40;
+      const c = cv.getContext('2d');
+      c.beginPath(); c.moveTo(20, 2); c.lineTo(38, 20); c.lineTo(20, 38); c.lineTo(2, 20); c.closePath();
+      c.fillStyle = color; c.fill(); c.lineWidth = 2.5; c.strokeStyle = '#fff'; c.stroke();
+      drawFeatureGlyph(c, kind, GLYPH_INK[code]);
+      map.addImage(`nhvr-f-${kind}-${code}`, c.getImageData(0, 0, 40, 40), { pixelRatio: 2 });
+    }));
+  };
+  const FEATURE_TEXT = ['downcase', ['concat', ['coalesce', ['get', 'category'], ''], ' ', ['coalesce', ['get', 'subcategory'], ''], ' ', ['coalesce', ['get', 'title'], '']]];
+  const FEATURE_ICON = ['concat', 'nhvr-f-',
+    ['case',
+      ['in', 'turn', FEATURE_TEXT], 'turn',
+      ['in', 'crossing', FEATURE_TEXT], 'rail',
+      ['in', 'bridge', FEATURE_TEXT], 'bridge',
+      ['in', 'speed', FEATURE_TEXT], 'speed',
+      'other'],
+    '-', ['coalesce', ['get', 'access_code'], 'Restricted']];  // rule points without a code are restrictions (red in the NHVR map)
+
+  const addAssetIcons = () => {
+    ASSET_TYPES.forEach((type) => Object.entries(ASSET_FILL).forEach(([code, color]) => {
+      const cv = document.createElement('canvas'); cv.width = cv.height = 40;
+      const c = cv.getContext('2d');
+      c.beginPath(); c.moveTo(20, 2); c.lineTo(38, 20); c.lineTo(20, 38); c.lineTo(2, 20); c.closePath();
+      c.fillStyle = color; c.fill(); c.lineWidth = 2.5; c.strokeStyle = '#fff'; c.stroke();
+      drawGlyph(c, type, GLYPH_INK[code]);
+      map.addImage(`nhvr-${type}-${code}`, c.getImageData(0, 0, 40, 40), { pixelRatio: 2 });
+    }));
+  };
+
+  // The tileset holds each road layer only in its own zoom range (national 0-5, overview 6-10, roads 11-16), so a
+  // tile at the next zoom has to load before the new layer can draw. To avoid a blank flash, each style layer is
+  // visible one zoom level beyond its tile range on both sides: Mapbox keeps the previous zoom's tiles on screen as
+  // placeholders and the old layer keeps drawing from them until the new tiles arrive.
+
+  // A road layer = a soft, blurred glow underneath + the bright core line, both from the same source-layer.
+  const roadLayer = (id, sourceLayer, minzoom, maxzoom) => {
+    const base = { type: 'line', source: 'nhvr', slot: 'middle', 'source-layer': sourceLayer, minzoom, layout: { 'line-cap': 'round', 'line-join': 'round' } };
+    if (maxzoom !== undefined) base.maxzoom = maxzoom;
+    map.addLayer({ ...base, id: id + '-glow', paint: { 'line-color': ACCESS_COLOR, 'line-width': GLOW_WIDTH, 'line-blur': 5, 'line-opacity': 0.3, 'line-emissive-strength': 1 } });
+    map.addLayer({ ...base, id, paint: { 'line-color': ACCESS_COLOR, 'line-width': LINE_WIDTH, 'line-emissive-strength': 1 } });
+  };
+
+  const loadMap = async () => {
+    if (mapboxgl.accessToken.startsWith('YOUR_')) { document.getElementById('info').textContent = 'Set mapboxgl.accessToken in this file first.'; return; }
+    vehicles = await (await fetch('data/nhvr-vehicle-networks.json')).json();
+
+    const sel = document.getElementById('vehicle');
+    sel.add(new Option('All networks', 'all'));
+    Object.entries(vehicles)
+      .sort((a, b) => a[1].name.localeCompare(b[1].name, 'en', { numeric: true }))
+      .forEach(([id, v]) => sel.add(new Option(v.name, id)));
+    sel.value = '4'; // B-double, up to 19m, over 50.5t
+    sel.addEventListener('change', () => { applyVehicle(); fitVehicle(); });
+
+    map = new mapboxgl.Map({
+      container: 'map',
+      style: 'mapbox://styles/mapbox/standard',
+      config: { basemap: { lightPreset: 'night', showPointOfInterestLabels: false, showTransitLabels: false, showRoadLabels: false } },
+      center: [144.96, -37.81], // Melbourne
+      zoom: 7,
+      minZoom: 1,
+      projection: 'mercator', // flat map instead of the globe Standard uses at low zoom
+    });
+    map.addControl(new mapboxgl.NavigationControl(), 'bottom-right');
+
+    map.on('style.load', () => {
+
+      map.addSource('nhvr', { type: 'vector', url: TILESET });
+      roadLayer('nhvr-national', 'roads_national', 0, 7);          // tiles 0-5: simplified national view
+      roadLayer('nhvr-overview', 'roads_overview', 5, 12);  // tiles 6-10
+      roadLayer('nhvr-roads', 'roads', 10);          // tiles 11-16
+      addAssetIcons();
+      // like the NHVR map: sign-shaped icons coloured by access; Approved ones only appear when zoomed in
+      const assetLayer = (id, codes, minzoom) => map.addLayer({
+        id, type: 'symbol', source: 'nhvr', slot: 'top', 'source-layer': 'assets', minzoom,
+        filter: ['match', ['get', 'access_code'], codes, true, false],
+        layout: {
+          'icon-image': ['concat', 'nhvr-', ['coalesce', ['get', 'asset_type'], 'Other'], '-', ['get', 'access_code']],
+          'icon-size': ['interpolate', ['linear'], ['zoom'], 9, 1.4, 13, 2.1, 16, 2.8],
+          'icon-allow-overlap': true,
+          'symbol-sort-key': ['match', ['get', 'access_code'], 'Restricted', 0, 'Approved with Conditions', 1, 2],
+        },
+        paint: { 'icon-emissive-strength': 1 },
+      });
+      assetLayer('nhvr-assets', ['Restricted', 'Approved with Conditions'], 9);
+      assetLayer('nhvr-assets-approved', ['Approved'], 12);
+
+      addFeatureIcons();
+      map.addLayer({
+        id: 'nhvr-features', type: 'symbol', source: 'nhvr', slot: 'top', 'source-layer': 'features', minzoom: 10,
+        layout: {
+          'icon-image': FEATURE_ICON,
+          'icon-size': ['interpolate', ['linear'], ['zoom'], 10, 1.4, 13, 2.1, 16, 2.8],
+          'icon-allow-overlap': true,
+          'symbol-sort-key': ['match', ['coalesce', ['get', 'access_code'], 'Restricted'], 'Approved with Conditions', 1, 'Approved', 2, 0],
+        },
+        paint: { 'icon-emissive-strength': 1 },
+      });
+
+      applyVehicle();
+      fitVehicle(false);
+      updateZoomHint();
+      map.on('zoom', updateZoomHint);
+
+      const click = (e) => {
+        const f = e.features[0];
+        new mapboxgl.Popup({ closeButton: true })
+          .setLngLat(e.lngLat)
+          .setHTML(popupHtml(f.properties))
+          .addTo(map);
+      };
+      ['nhvr-assets-approved', 'nhvr-assets', 'nhvr-features'].forEach((id) => {
+        map.on('click', id, click);
+        map.on('mouseenter', id, () => { map.getCanvas().style.cursor = 'pointer'; });
+        map.on('mouseleave', id, () => { map.getCanvas().style.cursor = ''; });
+      });
+    });
+  };
+
+  loadMap();
+</script>
+
+</html>

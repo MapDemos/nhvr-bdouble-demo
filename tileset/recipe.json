@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "layers": {
+    "roads_national": {
+      "source": "mapbox://tileset-source/__USERNAME__/nhvr-roads-national",
+      "minzoom": 0,
+      "maxzoom": 5,
+      "tiles": {
+        "layer_size": 2500
+      }
+    },
+    "roads_overview": {
+      "source": "mapbox://tileset-source/__USERNAME__/nhvr-roads",
+      "minzoom": 6,
+      "maxzoom": 10,
+      "features": {
+        "attributes": {
+          "allowed_output": [
+            "networks",
+            "access_code"
+          ]
+        }
+      },
+      "tiles": {
+        "layer_size": 2500
+      }
+    },
+    "roads": {
+      "source": "mapbox://tileset-source/__USERNAME__/nhvr-roads",
+      "minzoom": 11,
+      "maxzoom": 16,
+      "tiles": {
+        "layer_size": 2500
+      }
+    },
+    "assets": {
+      "source": "mapbox://tileset-source/__USERNAME__/nhvr-assets",
+      "minzoom": 9,
+      "maxzoom": 16
+    },
+    "features": {
+      "source": "mapbox://tileset-source/__USERNAME__/nhvr-features",
+      "minzoom": 9,
+      "maxzoom": 16
+    }
+  }
+}
